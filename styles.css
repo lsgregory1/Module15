@@ -1,0 +1,158 @@
+:root {
+    --green: #004040;
+    --light: #f4f4f4;
+    --border: #dcdcdc;
+    --accent: #c62828;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222;
+}
+
+/* HEADER */
+.header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--green);
+    color: white;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 70px;
+}
+
+.search-box input {
+    padding: 7px;
+    width: 200px;
+}
+
+.search-box button {
+    padding: 7px 10px;
+    background: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+.top-nav {
+    background: #063f3f;
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+    justify-content: center;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* LAYOUT */
+.layout {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: var(--light);
+    padding: 20px;
+    border: 1px solid var(--border);
+}
+
+.sidebar h2 {
+    margin-top: 0;
+}
+
+.sidebar ul {
+    padding-left: 15px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 5px 0;
+    color: var(--green);
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+.right .photo {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* MAIN CONTENT */
+.content h2 {
+    margin-top: 0;
+}
+
+.card {
+    margin: 25px 0;
+    padding: 15px;
+    border: 1px solid var(--border);
+    background: var(--light);
+    border-radius: 6px;
+    text-align: center;
+}
+
+.card img {
+    width: 70%;
+    border-radius: 6px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button.full {
+    width: 100%;
+    text-align: center;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--green);
+    color: white;
+    margin-top: 40px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+    .sidebar {
+        order: 2;
+    }
+    .right {
+        order: 3;
+    }
+    .content {
+        order: 1;
+    }
+}
